@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T11:25:08.563Z",
+  "fetched_at": "2026-11-30T11:26:15.394Z",
   "entries": [
     {
       "pmid": "43104486",
@@ -37,11 +37,18 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "42977036",
-      "title": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
-      "journal": "Ageing research reviews",
-      "date": "2026-11-03",
-      "topic": "spermidine"
+      "pmid": "43090416",
+      "title": "Investigating the Acute Effects of American Ginseng (Panax quinquefolius L.) on Naturally Aged Rats: A Study Using Serum and Brain Metabolomics Analysis.",
+      "journal": "Metabolites",
+      "date": "2026-11-11",
+      "topic": "glycine"
+    },
+    {
+      "pmid": "43008267",
+      "title": "Age-Dependent Alterations in Glutathione Metabolites Following Muscle Injury.",
+      "journal": "Canadian journal of physiology and pharmacology",
+      "date": "2026-11-10",
+      "topic": "glycine"
     },
     {
       "pmid": "43084901",
@@ -51,39 +58,11 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43034819",
-      "title": "Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity.",
-      "journal": "Cureus",
-      "date": "2026-10-15",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42858321",
-      "title": "Effects of Spermidine Supplementation on Vascular Brain Health in Older Individuals with Subjective Cognitive Decline - An Exploratory MRI Analysis.",
-      "journal": "Aging and disease",
-      "date": "2026-10-09",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42858331",
-      "title": "Ginkgolide B as a Candidate Gerotherapeutic: Evidence, Evidentiary Limits, and Translational Requirements.",
-      "journal": "Aging and disease",
-      "date": "2026-10-02",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42852089",
-      "title": "Polyamines, cardiorespiratory fitness, body composition, and mitochondrial function in older patients with coronary artery disease.",
-      "journal": "European heart journal open",
-      "date": "2026-09-21",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42872291",
-      "title": "Aging rate indicators and the search for anti-aging drugs.",
-      "journal": "Frontiers in science",
-      "date": "2026-01-01",
-      "topic": "ITP"
+      "pmid": "42884572",
+      "title": "Dietary Zinc Glycine Supplementation Attenuates Aging-Driven Cochlear Hair Cell Oxidative Injury and Hearing Loss.",
+      "journal": "Nutrients",
+      "date": "2026-09-23",
+      "topic": "glycine"
     }
   ]
 }
