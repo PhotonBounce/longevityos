@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T11:26:15.394Z",
+  "fetched_at": "2026-12-01T11:30:52.059Z",
   "entries": [
     {
       "pmid": "43104486",
@@ -7,6 +7,27 @@
       "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
       "date": "2026-12-15",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43114043",
+      "title": "Generational Conversations: Heterochronic Transplantation Probes Rejuvenation and Accelerated Aging in a Real-world Scenario.",
+      "journal": "Transplantation",
+      "date": "2026-12-01",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43110328",
+      "title": "CD137 mediates apoptosis resistance in senescent vascular smooth muscle cells by inducing imbalanced alternative splicing of Bcl-x.",
+      "journal": "Journal of molecular and cellular cardiology",
+      "date": "2026-11-28",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43109833",
+      "title": "Mechanisms involved in vascular aging: potential beneficial effects of anti-aging compounds in pathological vascular remodeling.",
+      "journal": "Clinica e investigacion en arteriosclerosis : publicacion oficial de la Sociedad Espanola de Arteriosclerosis",
+      "date": "2026-11-28",
+      "topic": "NAD+"
     },
     {
       "pmid": "43104727",
@@ -30,6 +51,20 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43105653",
+      "title": "Macrophage senescence in diabetic kidney disease: an identity gap and a testable, phase-dependent framework.",
+      "journal": "Frontiers in immunology",
+      "date": "2026-11-13",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43105373",
+      "title": "Cellular senescence and benign prostatic hyperplasia: the pathological role of the senescence-associated secretory phenotype and the translational potential of senolytics.",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-11-13",
+      "topic": "senolytics"
+    },
+    {
       "pmid": "43105519",
       "title": "Tuberous sclerosis complex: molecular pathogenesis, multidisciplinary management and future therapy.",
       "journal": "Frontiers in neurology",
@@ -51,11 +86,67 @@
       "topic": "glycine"
     },
     {
-      "pmid": "43084901",
-      "title": "The aging brain and epilepsy: Current knowledge and novel therapeutic targets.",
-      "journal": "Pharmacological reviews",
-      "date": "2026-10-30",
-      "topic": "rapamycin"
+      "pmid": "42994542",
+      "title": "From NAD(+) elevation to clinical benefit: Tissue-specific regulation and translational barriers in aging and age-related disease.",
+      "journal": "Pharmacological research",
+      "date": "2026-11-06",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43088457",
+      "title": "NAD(+)/NADH as the Electrochemical Currency and Other Specific Electron Transfer Molecules in Health and Disease.",
+      "journal": "Current issues in molecular biology",
+      "date": "2026-11-03",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "42977036",
+      "title": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
+      "journal": "Ageing research reviews",
+      "date": "2026-11-03",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43105964",
+      "title": "Beyond Anti-aging: A Resilience-Centered Framework for Skin Longevity and the Emerging Role of Topical Adaptogens.",
+      "journal": "Cureus",
+      "date": "2026-10-28",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43030118",
+      "title": "Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study.",
+      "journal": "Nutrients",
+      "date": "2026-10-23",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43034819",
+      "title": "Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity.",
+      "journal": "Cureus",
+      "date": "2026-10-15",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858321",
+      "title": "Effects of Spermidine Supplementation on Vascular Brain Health in Older Individuals with Subjective Cognitive Decline - An Exploratory MRI Analysis.",
+      "journal": "Aging and disease",
+      "date": "2026-10-09",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858331",
+      "title": "Ginkgolide B as a Candidate Gerotherapeutic: Evidence, Evidentiary Limits, and Translational Requirements.",
+      "journal": "Aging and disease",
+      "date": "2026-10-02",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43106778",
+      "title": "Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence.",
+      "journal": "BioImpacts : BI",
+      "date": "2026-09-28",
+      "topic": "senolytics"
     },
     {
       "pmid": "42884572",
@@ -63,6 +154,34 @@
       "journal": "Nutrients",
       "date": "2026-09-23",
       "topic": "glycine"
+    },
+    {
+      "pmid": "42852089",
+      "title": "Polyamines, cardiorespiratory fitness, body composition, and mitochondrial function in older patients with coronary artery disease.",
+      "journal": "European heart journal open",
+      "date": "2026-09-21",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42781074",
+      "title": "Therapeutic Targeting of Inflammaging and Emerging Strategies for Managing Age-Related Multimorbidity: A Narrative Review.",
+      "journal": "Clinical interventions in aging",
+      "date": "2026-09-19",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "42787547",
+      "title": "Narrative review of intravenous NAD(+) and NAD(+) precursors in wellness and translational medicine.",
+      "journal": "Frontiers in aging",
+      "date": "2026-09-10",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43114325",
+      "title": "Multiomics reprogramming reverses disease susceptibility in Magallana gigas during aging.",
+      "journal": "BMC biology",
+      "date": "2026-09-04",
+      "topic": "rapamycin"
     }
   ]
 }
