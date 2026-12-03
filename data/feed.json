@@ -1,11 +1,18 @@
 {
-  "fetched_at": "2026-12-02T11:31:39.708Z",
+  "fetched_at": "2026-12-03T11:30:46.827Z",
   "entries": [
     {
-      "pmid": "43104486",
-      "title": "Targeted Activation of ROBO1 Mitigates Age-Related Osteoporosis by Enhancing Autophagic Flux.",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-      "date": "2026-12-15",
+      "pmid": "43126217",
+      "title": "Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.",
+      "journal": "Pharmacology & therapeutics",
+      "date": "2026-12-02",
+      "topic": "rapamycin"
+    },
+    {
+      "pmid": "43123800",
+      "title": "mTOR Inhibitors for Healthspan Extension: A Meta-Analysis of Randomized Trials.",
+      "journal": "Journal of drugs in dermatology : JDD",
+      "date": "2026-12-01",
       "topic": "rapamycin"
     },
     {
@@ -16,46 +23,11 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43121013",
-      "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
-      "journal": "Diabetes, obesity & metabolism",
-      "date": "2026-12-01",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "43038987",
-      "title": "Microbial bile acid deconjugation counters metabolic decline in aging.",
-      "journal": "Cell metabolism",
-      "date": "2026-12-01",
-      "topic": "taurine"
-    },
-    {
       "pmid": "43104727",
       "title": "Spatially Organized Core-Shell Microcapsules Harness Epidermal-Dermal Coupling for Anti-Photoaging Therapy.",
       "journal": "Small (Weinheim an der Bergstrasse, Germany)",
       "date": "2026-11-27",
       "topic": "rapamycin"
-    },
-    {
-      "pmid": "43099196",
-      "title": "The Metabolism-Proteostasis Axis in Stem Cell Fate and Bone Marrow Niche Homeostasis: A Review.",
-      "journal": "Stem cell reviews and reports",
-      "date": "2026-11-27",
-      "topic": "rapamycin"
-    },
-    {
-      "pmid": "43051097",
-      "title": "Circulating plasma taurine, GDF-15, and FGF-21 levels as candidate biomarkers of healthy aging.",
-      "journal": "The journal of nutrition, health & aging",
-      "date": "2026-11-18",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "43037734",
-      "title": "Taurine metabolism: a potential target for neuroprotection in age-related neurodegenerative diseases.",
-      "journal": "Mammalian genome : official journal of the International Mammalian Genome Society",
-      "date": "2026-11-16",
-      "topic": "taurine"
     },
     {
       "pmid": "43105519",
@@ -65,32 +37,11 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43107974",
-      "title": "Plasma metabolic fingerprinting identifies phenylalanine as a mortality biomarker in elderly ARDS patients.",
-      "journal": "Respiratory research",
-      "date": "2026-09-05",
-      "topic": "taurine"
-    },
-    {
       "pmid": "43114325",
       "title": "Multiomics reprogramming reverses disease susceptibility in Magallana gigas during aging.",
       "journal": "BMC biology",
       "date": "2026-09-04",
       "topic": "rapamycin"
-    },
-    {
-      "pmid": "43099490",
-      "title": "Tauroursodeoxycholic acid rescues aged oocyte maturation in vitro by alleviating ER stress-induced PERK-eIF2α-CHOP activation.",
-      "journal": "BMC biology",
-      "date": "2026-08-26",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "42872291",
-      "title": "Aging rate indicators and the search for anti-aging drugs.",
-      "journal": "Frontiers in science",
-      "date": "2026-01-01",
-      "topic": "ITP"
     }
   ]
 }
