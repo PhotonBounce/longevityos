@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T11:25:16.694Z",
+  "fetched_at": "2026-12-09T11:29:20.442Z",
   "entries": [
     {
       "pmid": "43126217",
@@ -30,17 +30,17 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43151679",
+      "title": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
+      "journal": "Frontiers in immunology",
+      "date": "2026-11-23",
+      "topic": "rapamycin"
+    },
+    {
       "pmid": "43131482",
       "title": "Metabolic Reprogramming in the Aging Heart: Mechanisms, Cellular Senescence, and Translational Perspectives.",
       "journal": "Aging and disease",
       "date": "2026-11-19",
-      "topic": "rapamycin"
-    },
-    {
-      "pmid": "43114325",
-      "title": "Multiomics reprogramming reverses disease susceptibility in Magallana gigas during aging.",
-      "journal": "BMC biology",
-      "date": "2026-09-04",
       "topic": "rapamycin"
     }
   ]
