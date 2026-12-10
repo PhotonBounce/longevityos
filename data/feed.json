@@ -1,6 +1,55 @@
 {
-  "fetched_at": "2026-12-09T11:29:20.442Z",
+  "fetched_at": "2026-12-10T11:29:35.673Z",
   "entries": [
+    {
+      "pmid": "43152607",
+      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
+      "journal": "Gut microbes",
+      "date": "2026-12-31",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43148695",
+      "title": "Delayed senolytic therapy enhances functional recovery and reparative responses after spinal cord injury.",
+      "journal": "Experimental neurology",
+      "date": "2026-12-07",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43152751",
+      "title": "Senolytics: further evidence for a personalized approach: commentary on Sapieha P. et al. (2026).",
+      "journal": "Aging",
+      "date": "2026-12-06",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43139846",
+      "title": "Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes.",
+      "journal": "Nature metabolism",
+      "date": "2026-12-04",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43139121",
+      "title": "Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1-Mutated Breast Cancer.",
+      "journal": "Cancer letters",
+      "date": "2026-12-04",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43139071",
+      "title": "Senolytic UBX1325 (foselutoclax) in diabetic macular edema: the ASPIRE phase 2b trial.",
+      "journal": "Aging",
+      "date": "2026-12-04",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43141166",
+      "title": "SmEnhancin Cleaves CD44 to Selectively Eliminate Senescent Cells by Enhancing Apoptosis.",
+      "journal": "MedComm",
+      "date": "2026-12-03",
+      "topic": "senolytics"
+    },
     {
       "pmid": "43126217",
       "title": "Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.",
@@ -30,6 +79,13 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43121013",
+      "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-01",
+      "topic": "taurine"
+    },
+    {
       "pmid": "43151679",
       "title": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
       "journal": "Frontiers in immunology",
@@ -42,6 +98,62 @@
       "journal": "Aging and disease",
       "date": "2026-11-19",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43051097",
+      "title": "Circulating plasma taurine, GDF-15, and FGF-21 levels as candidate biomarkers of healthy aging.",
+      "journal": "The journal of nutrition, health & aging",
+      "date": "2026-11-18",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43090416",
+      "title": "Investigating the Acute Effects of American Ginseng (Panax quinquefolius L.) on Naturally Aged Rats: A Study Using Serum and Brain Metabolomics Analysis.",
+      "journal": "Metabolites",
+      "date": "2026-11-11",
+      "topic": "glycine"
+    },
+    {
+      "pmid": "43008267",
+      "title": "Age-Dependent Alterations in Glutathione Metabolites Following Muscle Injury.",
+      "journal": "Canadian journal of physiology and pharmacology",
+      "date": "2026-11-10",
+      "topic": "glycine"
+    },
+    {
+      "pmid": "42884572",
+      "title": "Dietary Zinc Glycine Supplementation Attenuates Aging-Driven Cochlear Hair Cell Oxidative Injury and Hearing Loss.",
+      "journal": "Nutrients",
+      "date": "2026-09-23",
+      "topic": "glycine"
+    },
+    {
+      "pmid": "43127593",
+      "title": "Taurine-loaded extracellular vesicles suppress mtDNA-cGAS-STING signaling by enhancing SIRT1-dependent mitophagy to alleviate neuronal senescence after spinal cord injury.",
+      "journal": "Journal of nanobiotechnology",
+      "date": "2026-09-12",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43107974",
+      "title": "Plasma metabolic fingerprinting identifies phenylalanine as a mortality biomarker in elderly ARDS patients.",
+      "journal": "Respiratory research",
+      "date": "2026-09-05",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43099490",
+      "title": "Tauroursodeoxycholic acid rescues aged oocyte maturation in vitro by alleviating ER stress-induced PERK-eIF2α-CHOP activation.",
+      "journal": "BMC biology",
+      "date": "2026-08-26",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "42872291",
+      "title": "Aging rate indicators and the search for anti-aging drugs.",
+      "journal": "Frontiers in science",
+      "date": "2026-01-01",
+      "topic": "ITP"
     }
   ]
 }
