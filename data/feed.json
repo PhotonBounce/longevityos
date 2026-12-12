@@ -1,6 +1,41 @@
 {
-  "fetched_at": "2026-12-11T11:29:15.127Z",
+  "fetched_at": "2026-12-12T11:26:51.241Z",
   "entries": [
+    {
+      "pmid": "43129535",
+      "title": "A randomized controlled trial investigating the effect of spermidine-enriched dietary supplementation on fertility-related outcomes and sleep quality in men with spermatogenic failure.",
+      "journal": "Current urology",
+      "date": "2027-01-01",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42977036",
+      "title": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
+      "journal": "Ageing research reviews",
+      "date": "2027-01-01",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43152607",
+      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
+      "journal": "Gut microbes",
+      "date": "2026-12-31",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43172577",
+      "title": "Measure, target, simulate: quantitative systems pharmacology as the mechanistic bridge in ageing drug discovery.",
+      "journal": "Drug discovery today",
+      "date": "2026-12-11",
+      "topic": "rapamycin"
+    },
+    {
+      "pmid": "43172583",
+      "title": "Logic AND-gated PROTAC activation for elimination of senescent hepatocytes in liver fibrosis.",
+      "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+      "date": "2026-12-11",
+      "topic": "senolytics"
+    },
     {
       "pmid": "43165656",
       "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
@@ -9,11 +44,18 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43126217",
-      "title": "Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.",
-      "journal": "Pharmacology & therapeutics",
-      "date": "2026-12-02",
-      "topic": "rapamycin"
+      "pmid": "43167800",
+      "title": "Senescence-associated changes in hair follicle stem cells: implications for androgenetic alopecia.",
+      "journal": "Stem cell research & therapy",
+      "date": "2026-12-10",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43165094",
+      "title": "Targeting endothelial cell senescence: an emerging frontier in stroke prevention and management.",
+      "journal": "Molecular biology reports",
+      "date": "2026-12-10",
+      "topic": "senolytics"
     },
     {
       "pmid": "43131480",
@@ -21,6 +63,62 @@
       "journal": "Aging and disease",
       "date": "2026-12-01",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43121013",
+      "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-01",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43145911",
+      "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+      "journal": "Current Alzheimer research",
+      "date": "2026-11-30",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43108222",
+      "title": "Circulating biological age biomarkers for evaluating aging intervention effects.",
+      "journal": "Biogerontology",
+      "date": "2026-11-30",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43109833",
+      "title": "Mechanisms involved in vascular aging: potential beneficial effects of anti-aging compounds in pathological vascular remodeling.",
+      "journal": "Clinica e investigacion en arteriosclerosis : publicacion oficial de la Sociedad Espanola de Arteriosclerosis",
+      "date": "2026-11-28",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43169370",
+      "title": "Metabolic reprogramming in senescent fibroblasts: implications for the tumor microenvironment.",
+      "journal": "Frontiers in aging",
+      "date": "2026-11-26",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43169235",
+      "title": "Placental senescence in fetal growth restriction: molecular mechanisms, biomarkers, and therapeutic implications.",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-11-26",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43084581",
+      "title": "Effect of metformin on HIV reservoir, inflammation and cell differentiation in non-diabetic older people with HIV: a two-year placebo-controlled pilot trial (Metforaging).",
+      "journal": "The Journal of infectious diseases",
+      "date": "2026-11-25",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43112641",
+      "title": "Mitigating biological aging in presbycusis: The potential role of lifestyle interventions.",
+      "journal": "American journal of otolaryngology",
+      "date": "2026-11-24",
+      "topic": "metformin"
     },
     {
       "pmid": "43151679",
@@ -37,11 +135,123 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43051097",
+      "title": "Circulating plasma taurine, GDF-15, and FGF-21 levels as candidate biomarkers of healthy aging.",
+      "journal": "The journal of nutrition, health & aging",
+      "date": "2026-11-18",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43091845",
+      "title": "The Role of Autophagy in Aging and Longevity: A Comprehensive Review of Therapeutic Strategies to Modulate Autophagy and Promote Healthy Aging.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-11-14",
+      "topic": "metformin"
+    },
+    {
       "pmid": "43162901",
       "title": "The Female Epigenetic Chronometer: From Fetal Programming and Gestational Stress to Menopausal Longevity.",
       "journal": "Cureus",
       "date": "2026-11-08",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "42994542",
+      "title": "From NAD(+) elevation to clinical benefit: Tissue-specific regulation and translational barriers in aging and age-related disease.",
+      "journal": "Pharmacological research",
+      "date": "2026-11-06",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43065638",
+      "title": "Life aspirations, risk-benefit perceptions, and public acceptance of candidate gerotherapeutic medications: a preregistered national survey in Singapore.",
+      "journal": "Frontiers in aging",
+      "date": "2026-11-06",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43088457",
+      "title": "NAD(+)/NADH as the Electrochemical Currency and Other Specific Electron Transfer Molecules in Health and Disease.",
+      "journal": "Current issues in molecular biology",
+      "date": "2026-11-03",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43030118",
+      "title": "Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study.",
+      "journal": "Nutrients",
+      "date": "2026-10-23",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43034819",
+      "title": "Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity.",
+      "journal": "Cureus",
+      "date": "2026-10-15",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858321",
+      "title": "Effects of Spermidine Supplementation on Vascular Brain Health in Older Individuals with Subjective Cognitive Decline - An Exploratory MRI Analysis.",
+      "journal": "Aging and disease",
+      "date": "2026-10-09",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858331",
+      "title": "Ginkgolide B as a Candidate Gerotherapeutic: Evidence, Evidentiary Limits, and Translational Requirements.",
+      "journal": "Aging and disease",
+      "date": "2026-10-02",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43167289",
+      "title": "Disrupting TERT-USP7 interaction to induces telomere-dependent senescence in hepatocellular carcinoma via mannose metabolism modulation.",
+      "journal": "Cell death & disease",
+      "date": "2026-09-22",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "42781074",
+      "title": "Therapeutic Targeting of Inflammaging and Emerging Strategies for Managing Age-Related Multimorbidity: A Narrative Review.",
+      "journal": "Clinical interventions in aging",
+      "date": "2026-09-19",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43127593",
+      "title": "Taurine-loaded extracellular vesicles suppress mtDNA-cGAS-STING signaling by enhancing SIRT1-dependent mitophagy to alleviate neuronal senescence after spinal cord injury.",
+      "journal": "Journal of nanobiotechnology",
+      "date": "2026-09-12",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "42787547",
+      "title": "Narrative review of intravenous NAD(+) and NAD(+) precursors in wellness and translational medicine.",
+      "journal": "Frontiers in aging",
+      "date": "2026-09-10",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43107974",
+      "title": "Plasma metabolic fingerprinting identifies phenylalanine as a mortality biomarker in elderly ARDS patients.",
+      "journal": "Respiratory research",
+      "date": "2026-09-05",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43099490",
+      "title": "Tauroursodeoxycholic acid rescues aged oocyte maturation in vitro by alleviating ER stress-induced PERK-eIF2α-CHOP activation.",
+      "journal": "BMC biology",
+      "date": "2026-08-26",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "42872291",
+      "title": "Aging rate indicators and the search for anti-aging drugs.",
+      "journal": "Frontiers in science",
+      "date": "2026-01-01",
+      "topic": "ITP"
     }
   ]
 }
