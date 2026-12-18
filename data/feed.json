@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2026-12-17T11:25:10.023Z",
+  "fetched_at": "2026-12-18T11:25:50.950Z",
   "entries": [
+    {
+      "pmid": "43206297",
+      "title": "Cardiovascular and Mortality Outcomes After Adding an SGLT2 Inhibitor Versus a GLP-1 Receptor Agonist in Metformin-Treated Type 2 Diabetes: A Target Trial Emulation in China.",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-17",
+      "topic": "metformin"
+    },
     {
       "pmid": "43172577",
       "title": "Measure, target, simulate: quantitative systems pharmacology as the mechanistic bridge in ageing drug discovery.",
@@ -16,6 +23,41 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43183898",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12-01",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "42994542",
+      "title": "From NAD(+) elevation to clinical benefit: Tissue-specific regulation and translational barriers in aging and age-related disease.",
+      "journal": "Pharmacological research",
+      "date": "2026-12-01",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43145911",
+      "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+      "journal": "Current Alzheimer research",
+      "date": "2026-11-30",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43108222",
+      "title": "Circulating biological age biomarkers for evaluating aging intervention effects.",
+      "journal": "Biogerontology",
+      "date": "2026-11-30",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43109833",
+      "title": "Mechanisms involved in vascular aging: potential beneficial effects of anti-aging compounds in pathological vascular remodeling.",
+      "journal": "Clinica e investigacion en arteriosclerosis : publicacion oficial de la Sociedad Espanola de Arteriosclerosis",
+      "date": "2026-11-28",
+      "topic": "NAD+"
+    },
+    {
       "pmid": "43178195",
       "title": "Regulation of PI3K/Akt/mTOR signaling and inhibition of MAO-B mediate the protective effect of Demethyleneberberine on dopaminergic neurons in Parkinson's disease mice.",
       "journal": "Frontiers in aging neuroscience",
@@ -23,11 +65,18 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43151679",
-      "title": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
-      "journal": "Frontiers in immunology",
-      "date": "2026-11-23",
-      "topic": "rapamycin"
+      "pmid": "43112641",
+      "title": "Mitigating biological aging in presbycusis: The potential role of lifestyle interventions.",
+      "journal": "American journal of otolaryngology",
+      "date": "2026-11-24",
+      "topic": "metformin"
+    },
+    {
+      "pmid": "43091845",
+      "title": "The Role of Autophagy in Aging and Longevity: A Comprehensive Review of Therapeutic Strategies to Modulate Autophagy and Promote Healthy Aging.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-11-14",
+      "topic": "metformin"
     },
     {
       "pmid": "43178991",
@@ -42,6 +91,34 @@
       "journal": "Cureus",
       "date": "2026-11-08",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43088457",
+      "title": "NAD(+)/NADH as the Electrochemical Currency and Other Specific Electron Transfer Molecules in Health and Disease.",
+      "journal": "Current issues in molecular biology",
+      "date": "2026-11-03",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43030118",
+      "title": "Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study.",
+      "journal": "Nutrients",
+      "date": "2026-10-23",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43207074",
+      "title": "mTOR inhibition rejuvenates aged canine mesenchymal stem cells by restoring mitochondrial function and telomere integrity, and enhances therapeutic efficacy in atopic dermatitis.",
+      "journal": "Stem cell research & therapy",
+      "date": "2026-09-29",
+      "topic": "rapamycin"
+    },
+    {
+      "pmid": "42787547",
+      "title": "Narrative review of intravenous NAD(+) and NAD(+) precursors in wellness and translational medicine.",
+      "journal": "Frontiers in aging",
+      "date": "2026-09-10",
+      "topic": "NAD+"
     }
   ]
 }
