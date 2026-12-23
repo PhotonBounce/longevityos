@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T11:25:05.544Z",
+  "fetched_at": "2026-12-23T11:25:14.664Z",
   "entries": [
     {
       "pmid": "43210896",
@@ -30,17 +30,17 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43178991",
-      "title": "From Alveoli to Mitochondria: Respiratory and Aerobic Reserve as Therapeutic Targets in Longevity Medicine.",
-      "journal": "Cureus",
-      "date": "2026-11-11",
-      "topic": "rapamycin"
-    },
-    {
       "pmid": "43207074",
       "title": "mTOR inhibition rejuvenates aged canine mesenchymal stem cells by restoring mitochondrial function and telomere integrity, and enhances therapeutic efficacy in atopic dermatitis.",
       "journal": "Stem cell research & therapy",
       "date": "2026-09-29",
+      "topic": "rapamycin"
+    },
+    {
+      "pmid": "43228774",
+      "title": "A composite frailty index enables quantification of functional aging and identification of gerotherapeutic drugs in the house cricket.",
+      "journal": "npj aging",
+      "date": "2026-09-17",
       "topic": "rapamycin"
     }
   ]
