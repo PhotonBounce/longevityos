@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2026-12-23T11:25:14.664Z",
+  "fetched_at": "2026-12-24T11:25:29.822Z",
   "entries": [
+    {
+      "pmid": "43152607",
+      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
+      "journal": "Gut microbes",
+      "date": "2026-12-31",
+      "topic": "taurine"
+    },
     {
       "pmid": "43210896",
       "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects.",
@@ -23,11 +30,25 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43121013",
+      "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-01",
+      "topic": "taurine"
+    },
+    {
       "pmid": "43215037",
       "title": "Cardiovascular Longevity Medicine: From Established Prevention to Investigational Gerotherapeutics.",
       "journal": "Cureus",
       "date": "2026-11-18",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43051097",
+      "title": "Circulating plasma taurine, GDF-15, and FGF-21 levels as candidate biomarkers of healthy aging.",
+      "journal": "The journal of nutrition, health & aging",
+      "date": "2026-11-18",
+      "topic": "taurine"
     },
     {
       "pmid": "43207074",
@@ -42,6 +63,27 @@
       "journal": "npj aging",
       "date": "2026-09-17",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43127593",
+      "title": "Taurine-loaded extracellular vesicles suppress mtDNA-cGAS-STING signaling by enhancing SIRT1-dependent mitophagy to alleviate neuronal senescence after spinal cord injury.",
+      "journal": "Journal of nanobiotechnology",
+      "date": "2026-09-12",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43107974",
+      "title": "Plasma metabolic fingerprinting identifies phenylalanine as a mortality biomarker in elderly ARDS patients.",
+      "journal": "Respiratory research",
+      "date": "2026-09-05",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43099490",
+      "title": "Tauroursodeoxycholic acid rescues aged oocyte maturation in vitro by alleviating ER stress-induced PERK-eIF2α-CHOP activation.",
+      "journal": "BMC biology",
+      "date": "2026-08-26",
+      "topic": "taurine"
     }
   ]
 }
