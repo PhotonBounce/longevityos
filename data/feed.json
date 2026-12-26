@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-25T11:25:07.783Z",
+  "fetched_at": "2026-12-26T11:25:03.240Z",
   "entries": [
+    {
+      "pmid": "43129535",
+      "title": "A randomized controlled trial investigating the effect of spermidine-enriched dietary supplementation on fertility-related outcomes and sleep quality in men with spermatogenic failure.",
+      "journal": "Current urology",
+      "date": "2027-01-01",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42977036",
+      "title": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
+      "journal": "Ageing research reviews",
+      "date": "2027-01-01",
+      "topic": "spermidine"
+    },
     {
       "pmid": "43152607",
       "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
@@ -30,11 +44,32 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43208835",
+      "title": "Qualia NAD+® Increases NAD+ Levels in Human Participants: A Double-Blind, Placebo-Controlled Study.",
+      "journal": "Integrative medicine (Encinitas, Calif.)",
+      "date": "2026-12-01",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "42994542",
+      "title": "From NAD(+) elevation to clinical benefit: Tissue-specific regulation and translational barriers in aging and age-related disease.",
+      "journal": "Pharmacological research",
+      "date": "2026-12-01",
+      "topic": "NAD+"
+    },
+    {
       "pmid": "43121013",
       "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
       "journal": "Diabetes, obesity & metabolism",
       "date": "2026-12-01",
       "topic": "taurine"
+    },
+    {
+      "pmid": "43109833",
+      "title": "Mechanisms involved in vascular aging: potential beneficial effects of anti-aging compounds in pathological vascular remodeling.",
+      "journal": "Clinica e investigacion en arteriosclerosis : publicacion oficial de la Sociedad Espanola de Arteriosclerosis",
+      "date": "2026-11-28",
+      "topic": "NAD+"
     },
     {
       "pmid": "43215037",
@@ -49,6 +84,48 @@
       "journal": "The journal of nutrition, health & aging",
       "date": "2026-11-18",
       "topic": "taurine"
+    },
+    {
+      "pmid": "43091845",
+      "title": "The Role of Autophagy in Aging and Longevity: A Comprehensive Review of Therapeutic Strategies to Modulate Autophagy and Promote Healthy Aging.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-11-14",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43088457",
+      "title": "NAD(+)/NADH as the Electrochemical Currency and Other Specific Electron Transfer Molecules in Health and Disease.",
+      "journal": "Current issues in molecular biology",
+      "date": "2026-11-03",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43030118",
+      "title": "Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study.",
+      "journal": "Nutrients",
+      "date": "2026-10-23",
+      "topic": "NAD+"
+    },
+    {
+      "pmid": "43034819",
+      "title": "Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity.",
+      "journal": "Cureus",
+      "date": "2026-10-15",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858321",
+      "title": "Effects of Spermidine Supplementation on Vascular Brain Health in Older Individuals with Subjective Cognitive Decline - An Exploratory MRI Analysis.",
+      "journal": "Aging and disease",
+      "date": "2026-10-09",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858331",
+      "title": "Ginkgolide B as a Candidate Gerotherapeutic: Evidence, Evidentiary Limits, and Translational Requirements.",
+      "journal": "Aging and disease",
+      "date": "2026-10-02",
+      "topic": "spermidine"
     },
     {
       "pmid": "43207074",
