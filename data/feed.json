@@ -1,33 +1,40 @@
 {
-  "fetched_at": "2026-12-29T11:26:01.551Z",
+  "fetched_at": "2026-12-30T11:25:47.016Z",
   "entries": [
     {
-      "pmid": "43129535",
-      "title": "A randomized controlled trial investigating the effect of spermidine-enriched dietary supplementation on fertility-related outcomes and sleep quality in men with spermatogenic failure.",
-      "journal": "Current urology",
+      "pmid": "43251279",
+      "title": "Cross-dataset Transcriptomic Analysis of Shared HGPS Features and Exploratory Quantum Network Benchmarking.",
+      "journal": "In vivo (Athens, Greece)",
       "date": "2027-01-01",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42977036",
-      "title": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
-      "journal": "Ageing research reviews",
-      "date": "2027-01-01",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "43152607",
-      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
-      "journal": "Gut microbes",
-      "date": "2026-12-31",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "43210896",
-      "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects.",
-      "journal": "Science advances",
-      "date": "2026-12-18",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43253678",
+      "title": "Mechanistically distinct stressors induce stimulus- and cell line-specific senescence programs in pancreatic cancer.",
+      "journal": "Acta histochemica",
+      "date": "2026-12-29",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43255469",
+      "title": "Targeting Cellular Senescence Through Healthy Lifestyle: How the Six Pillars of Lifestyle Medicine Modulate the Hallmarks of Aging.",
+      "journal": "American journal of lifestyle medicine",
+      "date": "2026-12-28",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43251635",
+      "title": "Periodontitis and immunosenescence: Mechanisms, systemic consequences, and emerging therapeutic targets.",
+      "journal": "Periodontology 2000",
+      "date": "2026-12-28",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43250962",
+      "title": "Decoding cellular senescence in aging and age-related diseases: From multimodal senotype mapping to precision senotherapeutics.",
+      "journal": "Ageing research reviews",
+      "date": "2026-12-28",
+      "topic": "senolytics"
     },
     {
       "pmid": "43211530",
@@ -35,6 +42,20 @@
       "journal": "Tissue & cell",
       "date": "2026-12-17",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43255721",
+      "title": "Calcium dyshomeostasis and cellular senescence in musculoskeletal diseases: from molecular mechanisms to Intervention strategies.",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-12-15",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43255547",
+      "title": "Mechanisms underlying cellular senescence and senotherapeutic targets in age-related macular degeneration, glaucoma, diabetic retinopathy and cataract.",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-12-15",
+      "topic": "senolytics"
     },
     {
       "pmid": "43247854",
@@ -51,13 +72,6 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43121013",
-      "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
-      "journal": "Diabetes, obesity & metabolism",
-      "date": "2026-12-01",
-      "topic": "taurine"
-    },
-    {
       "pmid": "43215037",
       "title": "Cardiovascular Longevity Medicine: From Established Prevention to Investigational Gerotherapeutics.",
       "journal": "Cureus",
@@ -65,67 +79,11 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43051097",
-      "title": "Circulating plasma taurine, GDF-15, and FGF-21 levels as candidate biomarkers of healthy aging.",
-      "journal": "The journal of nutrition, health & aging",
-      "date": "2026-11-18",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "43091845",
-      "title": "The Role of Autophagy in Aging and Longevity: A Comprehensive Review of Therapeutic Strategies to Modulate Autophagy and Promote Healthy Aging.",
-      "journal": "International journal of molecular sciences",
-      "date": "2026-11-14",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "43034819",
-      "title": "Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity.",
-      "journal": "Cureus",
-      "date": "2026-10-15",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42858321",
-      "title": "Effects of Spermidine Supplementation on Vascular Brain Health in Older Individuals with Subjective Cognitive Decline - An Exploratory MRI Analysis.",
-      "journal": "Aging and disease",
-      "date": "2026-10-09",
-      "topic": "spermidine"
-    },
-    {
-      "pmid": "42858331",
-      "title": "Ginkgolide B as a Candidate Gerotherapeutic: Evidence, Evidentiary Limits, and Translational Requirements.",
-      "journal": "Aging and disease",
-      "date": "2026-10-02",
-      "topic": "spermidine"
-    },
-    {
       "pmid": "43228774",
       "title": "A composite frailty index enables quantification of functional aging and identification of gerotherapeutic drugs in the house cricket.",
       "journal": "npj aging",
       "date": "2026-09-17",
       "topic": "rapamycin"
-    },
-    {
-      "pmid": "43127593",
-      "title": "Taurine-loaded extracellular vesicles suppress mtDNA-cGAS-STING signaling by enhancing SIRT1-dependent mitophagy to alleviate neuronal senescence after spinal cord injury.",
-      "journal": "Journal of nanobiotechnology",
-      "date": "2026-09-12",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "43107974",
-      "title": "Plasma metabolic fingerprinting identifies phenylalanine as a mortality biomarker in elderly ARDS patients.",
-      "journal": "Respiratory research",
-      "date": "2026-09-05",
-      "topic": "taurine"
-    },
-    {
-      "pmid": "43099490",
-      "title": "Tauroursodeoxycholic acid rescues aged oocyte maturation in vitro by alleviating ER stress-induced PERK-eIF2α-CHOP activation.",
-      "journal": "BMC biology",
-      "date": "2026-08-26",
-      "topic": "taurine"
     },
     {
       "pmid": "42872291",
