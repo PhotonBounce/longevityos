@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2027-01-01T11:25:20.678Z",
+  "fetched_at": "2027-01-02T11:25:01.916Z",
   "entries": [
+    {
+      "pmid": "43265477",
+      "title": "Codon-specific tRNA hydroxylation by ALKBH8 drives chronic inflammation and represents a senomorphic target for healthy aging.",
+      "journal": "Science advances",
+      "date": "2027-01-01",
+      "topic": "rapamycin"
+    },
     {
       "pmid": "43251279",
       "title": "Cross-dataset Transcriptomic Analysis of Shared HGPS Features and Exploratory Quantum Network Benchmarking.",
@@ -9,11 +16,74 @@
       "topic": "rapamycin"
     },
     {
+      "pmid": "43129535",
+      "title": "A randomized controlled trial investigating the effect of spermidine-enriched dietary supplementation on fertility-related outcomes and sleep quality in men with spermatogenic failure.",
+      "journal": "Current urology",
+      "date": "2027-01-01",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42977036",
+      "title": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
+      "journal": "Ageing research reviews",
+      "date": "2027-01-01",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43152607",
+      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
+      "journal": "Gut microbes",
+      "date": "2026-12-31",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43257713",
+      "title": "Age-associated T lymphocyte dysregulation disrupts alveolar epithelial homeostasis and promotes emphysema.",
+      "journal": "Cell reports",
+      "date": "2026-12-30",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43257140",
+      "title": "Cyclin D1 expression characterizes a highly senescent proximal tubular cell subpopulation in injured kidneys.",
+      "journal": "The Journal of clinical investigation",
+      "date": "2026-12-29",
+      "topic": "senolytics"
+    },
+    {
       "pmid": "43262881",
       "title": "Decoding exercise-induced muscle damage through the AMPK-mTORC1-FOXO signaling network: Autophagy, proteostasis, and myogenic regeneration.",
       "journal": "Pathology, research and practice",
       "date": "2026-12-26",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43262044",
+      "title": "Correction: Ya, J.; Bayraktutan, U. Senolytics and Senomorphics Targeting p38MAPK/NF-κB Pathway Protect Endothelial Cells from Oxidative Stress-Mediated Premature Senescence. Cells 2024, 13, 1292.",
+      "journal": "Cells",
+      "date": "2026-12-25",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43266316",
+      "title": "Cellular senescence as a multicellular amplifier of Alzheimer's disease: mechanistic convergence, clinical biomarkers, and therapeutic translation.",
+      "journal": "Frontiers in cellular neuroscience",
+      "date": "2026-12-18",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43264246",
+      "title": "Oridonin exhibits senolytic-like activity and reduces senescence-associated cytokine levels in cisplatin-treated esophageal squamous cell carcinoma cells.",
+      "journal": "Frontiers in pharmacology",
+      "date": "2026-12-17",
+      "topic": "senolytics"
+    },
+    {
+      "pmid": "43255721",
+      "title": "Calcium dyshomeostasis and cellular senescence in musculoskeletal diseases: from molecular mechanisms to Intervention strategies.",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-12-15",
+      "topic": "senolytics"
     },
     {
       "pmid": "43247854",
@@ -30,11 +100,60 @@
       "topic": "rapamycin"
     },
     {
-      "pmid": "43215037",
-      "title": "Cardiovascular Longevity Medicine: From Established Prevention to Investigational Gerotherapeutics.",
-      "journal": "Cureus",
+      "pmid": "43121013",
+      "title": "Plasma Taurine Concentrations Are Associated With Glycaemic Control and Handgrip Strength in Older Women With Type 2 Diabetes Mellitus.",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-01",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43051097",
+      "title": "Circulating plasma taurine, GDF-15, and FGF-21 levels as candidate biomarkers of healthy aging.",
+      "journal": "The journal of nutrition, health & aging",
       "date": "2026-11-18",
-      "topic": "rapamycin"
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43091845",
+      "title": "The Role of Autophagy in Aging and Longevity: A Comprehensive Review of Therapeutic Strategies to Modulate Autophagy and Promote Healthy Aging.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-11-14",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "43090416",
+      "title": "Investigating the Acute Effects of American Ginseng (Panax quinquefolius L.) on Naturally Aged Rats: A Study Using Serum and Brain Metabolomics Analysis.",
+      "journal": "Metabolites",
+      "date": "2026-11-11",
+      "topic": "glycine"
+    },
+    {
+      "pmid": "43034819",
+      "title": "Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity.",
+      "journal": "Cureus",
+      "date": "2026-10-15",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858321",
+      "title": "Effects of Spermidine Supplementation on Vascular Brain Health in Older Individuals with Subjective Cognitive Decline - An Exploratory MRI Analysis.",
+      "journal": "Aging and disease",
+      "date": "2026-10-09",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42858331",
+      "title": "Ginkgolide B as a Candidate Gerotherapeutic: Evidence, Evidentiary Limits, and Translational Requirements.",
+      "journal": "Aging and disease",
+      "date": "2026-10-02",
+      "topic": "spermidine"
+    },
+    {
+      "pmid": "42884572",
+      "title": "Dietary Zinc Glycine Supplementation Attenuates Aging-Driven Cochlear Hair Cell Oxidative Injury and Hearing Loss.",
+      "journal": "Nutrients",
+      "date": "2026-09-23",
+      "topic": "glycine"
     },
     {
       "pmid": "43228774",
@@ -42,6 +161,41 @@
       "journal": "npj aging",
       "date": "2026-09-17",
       "topic": "rapamycin"
+    },
+    {
+      "pmid": "43127593",
+      "title": "Taurine-loaded extracellular vesicles suppress mtDNA-cGAS-STING signaling by enhancing SIRT1-dependent mitophagy to alleviate neuronal senescence after spinal cord injury.",
+      "journal": "Journal of nanobiotechnology",
+      "date": "2026-09-12",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43107974",
+      "title": "Plasma metabolic fingerprinting identifies phenylalanine as a mortality biomarker in elderly ARDS patients.",
+      "journal": "Respiratory research",
+      "date": "2026-09-05",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "43099490",
+      "title": "Tauroursodeoxycholic acid rescues aged oocyte maturation in vitro by alleviating ER stress-induced PERK-eIF2α-CHOP activation.",
+      "journal": "BMC biology",
+      "date": "2026-08-26",
+      "topic": "taurine"
+    },
+    {
+      "pmid": "42872291",
+      "title": "Aging rate indicators and the search for anti-aging drugs.",
+      "journal": "Frontiers in science",
+      "date": "2026-01-01",
+      "topic": "ITP"
+    },
+    {
+      "pmid": "43008267",
+      "title": "Age-dependent alterations in glutathione metabolites following muscle injury.",
+      "journal": "Canadian journal of physiology and pharmacology",
+      "date": "2026-01-01",
+      "topic": "glycine"
     }
   ]
 }
